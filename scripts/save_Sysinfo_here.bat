@@ -1,20 +1,20 @@
 @echo off
 chcp 65001 >NUL
-title ⏳ Saving sysinfo...
+title ⏳ Backup of sysinfo...
 
-set "TARGET_FILE=%~dp0..\DATA\System_information.txt"
+set "TARGET_FILE=%~dp0..\DATA\System_info.txt"
 set LOGFILE=..\docs\Logbook.csv
 
 cls
 echo.
 echo      _________________________________
 echo.
-echo           Save System Information
+echo         Backup of System Information
 echo      _________________________________
 echo.
 echo.
 echo.
-echo This script will save the system information...
+echo This script will save your system information...
 echo.
 echo.
 echo.
@@ -29,7 +29,7 @@ echo.
 echo.
 echo.
 echo.
-echo Hold on to start the backup... (or abort with [Ctrl] [C])
+echo Backup is about to start...    (or abort now with [Ctrl] [C])
 timeout 9
 
 echo %DATE%; %TIME%; %COMPUTERNAME%; "Sysinfo"; Started; >>%LOGFILE%
@@ -37,7 +37,7 @@ msinfo32 /report %TARGET_FILE%
 timeout 60
 echo %DATE%; %TIME%; %COMPUTERNAME%; "Sysinfo"; Completed; >>%LOGFILE%
 
-title ✅ Sysinfo saved
+title ✅ Sysinfo backed up
 echo.
 echo ✅ System information saved to %TARGET_FILE%.
 echo.

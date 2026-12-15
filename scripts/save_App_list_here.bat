@@ -9,27 +9,27 @@ cls
 echo.
 echo      _________________________________
 echo.
-echo            Save Installed Apps
+echo            Backup of Installed Apps
 echo      _________________________________
 echo.
 echo.
 echo.
-echo This script will export a list of your installed applications...
+echo This script will export a list of your installed apps:
 echo.
 echo.
 echo.
-echo       TO: %TARGET_FILE%
+echo       TO : %TARGET_FILE%
 echo.
-echo    USING: winget
-echo.
-echo.
-echo.
-echo.
+echo    USING : winget
 echo.
 echo.
 echo.
 echo.
-echo Hold on to start the backup... (or abort with [Ctrl] [C])
+echo.
+echo.
+echo.
+echo.
+echo Backup is about to start...    (or abort now with [Ctrl] [C])
 timeout 9
 
 echo %DATE%; %TIME%; %COMPUTERNAME%; "Apps"; Started; >>%LOGFILE%
@@ -41,7 +41,7 @@ echo.
 echo ✅ List of installed apps saved to %TARGET_FILE%.
 echo   For recovery use 'winget import My_Apps.json' to re-install them.
 echo.
-echo 💡 Eject the drive properly(!) (when finished) and store it in a separate and secure location!
+echo 💡 When finished: Eject the drive properly(!) and store it in a separate and secure location!
 echo.
 pause
 exit 0

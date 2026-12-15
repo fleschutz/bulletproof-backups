@@ -34,7 +34,7 @@ echo.
 echo.
 echo.
 echo.
-echo Hold on to start the backup... (or abort with [Ctrl] [C])
+echo Backup is about to start...    (or abort now with [Ctrl] [C])
 timeout 9
 
 echo %DATE%; %TIME%; %COMPUTERNAME%; %SOURCE%; Started; >>%LOGFILE%
@@ -45,7 +45,7 @@ echo %DATE%; %TIME%; %COMPUTERNAME%; %SOURCE%; Completed; >>%LOGFILE%
 title ✅ Home folder backed up
 echo ✅ Backup of your Home folder completed successfully.
 echo.
-echo 💡 Eject the drive properly (when finished) and store it in a separate and secure location!
+echo 💡 When finished: Eject the drive properly(!) and store it in a separate and secure location!
 echo.
 pause
 exit 0
