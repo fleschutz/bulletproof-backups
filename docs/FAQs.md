@@ -32,7 +32,7 @@ What kind of data need a backup?
 --------------------------------
 Back up anything that can't be easily replaced! This includes:
 
-* **Digital keys** - VPN logins, credentials to the office, internet shops, software, services, etc.
+* **Digital keys** - Credentials to PCs, tablets, smartphones, VPN, SSH logins, internet shops, software, services, etc.
 * **Digital wallets** - BitCoins, Ethereums, etc. 
 * **Work and projects** - Documents, spreadsheets, financial databases, source code, CAD drawings, etc.
 * **Memories** - Pictures, family photos, travels, videos, recordings, screenshots, etc.
