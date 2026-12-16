@@ -40,6 +40,6 @@
 * Open an [Issue](https://github.com/fleschutz/bulletproof-backups/issues) if you encounter bugs or have feature ideas.
 * Create a [Pull Request](https://github.com/fleschutz/bulletproof-backups/pulls) if you'd like to improve something.
   
-📜 License & Copyright
------------------------
-This open source project is licensed under the CC0-1.0 license. All trademarks are the property of their respective owners.
+📜 License
+-----------
+*bulletproof-backups* is released under the MIT License. [LICENSE](https://github.com/fleschutz/bulletproof-backups/blobs/main/LICENSE) carries the full text.
