@@ -42,4 +42,4 @@
   
 📜 License
 -----------
-*bulletproof-backups* is released under the MIT License. [LICENSE](https://github.com/fleschutz/bulletproof-backups/blobs/main/LICENSE) carries the full text.
+*bulletproof-backups* is released under the MIT License. [LICENSE](https://github.com/fleschutz/bulletproof-backups/blob/main/LICENSE) carries the full text.
