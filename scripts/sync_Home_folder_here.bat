@@ -43,7 +43,7 @@ robocopy %SOURCE% %TARGET% %OPTIONS%
 echo %DATE%; %TIME%; %COMPUTERNAME%; %SOURCE%; Completed; >>%LOGFILE%
 
 title ✅ Home folder backed up
-echo ✅ Backup of your Home folder completed successfully.
+echo ✅ Backup of your Home folder completed and logged to logbook.
 echo.
 echo 💡 When finished: Eject the drive properly(!) and store it in a separate and secure location!
 echo.

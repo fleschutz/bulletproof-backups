@@ -38,7 +38,7 @@ echo %DATE%; %TIME%; %COMPUTERNAME%; "Apps"; Completed; >>%LOGFILE%
 
 title ✅ Apps exported
 echo.
-echo ✅ List of installed apps saved to %TARGET_FILE%.
+echo ✅ Application list saved to %TARGET_FILE% and logged to logbook.
 echo   For recovery use 'winget import My_Apps.json' to re-install them.
 echo.
 echo 💡 When finished: Eject the drive properly(!) and store it in a separate and secure location!

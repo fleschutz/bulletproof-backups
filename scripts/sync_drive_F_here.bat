@@ -41,7 +41,7 @@ robocopy %SOURCE% %TARGET% %OPTIONS%
 echo %DATE%; %TIME%; %COMPUTERNAME%; %SOURCE%; Completed; >>%LOGFILE%
 
 title ✅ Drive F: backed up
-echo ✅ Backup of drive F: completed successfully.
+echo ✅ Backup of drive F: completed and loggged to logbook.
 echo.
 echo 💡 When finished: Eject the drive properly(!) and store it in a separate and secure location!
 echo.

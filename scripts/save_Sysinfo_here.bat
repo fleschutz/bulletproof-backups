@@ -39,7 +39,7 @@ echo %DATE%; %TIME%; %COMPUTERNAME%; "Sysinfo"; Completed; >>%LOGFILE%
 
 title ✅ Sysinfo backed up
 echo.
-echo ✅ System information saved to %TARGET_FILE%.
+echo ✅ System information saved to %TARGET_FILE% and logged to logfile.
 echo.
 echo 💡 Eject the drive properly(!) (when finished) and store it in a separate and secure location!
 echo.
